@@ -1,0 +1,534 @@
+{
+ "mode": "test",
+ "pages": 163,
+ "steps": [
+  {
+   "name": "one reading, no check",
+   "values": 2756,
+   "accepted": 2756,
+   "wrong": 31,
+   "part": "pages as printed"
+  },
+  {
+   "name": "sure",
+   "values": 2756,
+   "accepted": 2724,
+   "wrong": 29,
+   "part": "pages as printed"
+  },
+  {
+   "name": "two formats agree",
+   "values": 2756,
+   "accepted": 2721,
+   "wrong": 4,
+   "part": "pages as printed"
+  },
+  {
+   "name": "second look agrees",
+   "values": 2756,
+   "accepted": 2702,
+   "wrong": 8,
+   "part": "pages as printed"
+  },
+  {
+   "name": "both agree",
+   "values": 2756,
+   "accepted": 2691,
+   "wrong": 2,
+   "part": "pages as printed"
+  },
+  {
+   "name": "agree + sure",
+   "values": 2756,
+   "accepted": 2668,
+   "wrong": 2,
+   "part": "pages as printed"
+  },
+  {
+   "name": "witness",
+   "values": 2756,
+   "accepted": 2624,
+   "wrong": 4,
+   "part": "pages as printed"
+  },
+  {
+   "name": "agree + sure + witness",
+   "values": 2756,
+   "accepted": 2599,
+   "wrong": 2,
+   "part": "pages as printed"
+  },
+  {
+   "name": "all, and page steady",
+   "values": 2756,
+   "accepted": 2566,
+   "wrong": 2,
+   "part": "pages as printed"
+  },
+  {
+   "name": "and long tables read again in halves",
+   "values": 2756,
+   "accepted": 2566,
+   "wrong": 2,
+   "part": "pages as printed"
+  },
+  {
+   "name": "one reading, no check",
+   "values": 1620,
+   "accepted": 1620,
+   "wrong": 204,
+   "part": "damaged pages"
+  },
+  {
+   "name": "sure",
+   "values": 1620,
+   "accepted": 1445,
+   "wrong": 118,
+   "part": "damaged pages"
+  },
+  {
+   "name": "two formats agree",
+   "values": 1620,
+   "accepted": 1448,
+   "wrong": 86,
+   "part": "damaged pages"
+  },
+  {
+   "name": "second look agrees",
+   "values": 1620,
+   "accepted": 1456,
+   "wrong": 76,
+   "part": "damaged pages"
+  },
+  {
+   "name": "both agree",
+   "values": 1620,
+   "accepted": 1375,
+   "wrong": 42,
+   "part": "damaged pages"
+  },
+  {
+   "name": "agree + sure",
+   "values": 1620,
+   "accepted": 1304,
+   "wrong": 19,
+   "part": "damaged pages"
+  },
+  {
+   "name": "witness",
+   "values": 1620,
+   "accepted": 1189,
+   "wrong": 25,
+   "part": "damaged pages"
+  },
+  {
+   "name": "agree + sure + witness",
+   "values": 1620,
+   "accepted": 1123,
+   "wrong": 10,
+   "part": "damaged pages"
+  },
+  {
+   "name": "all, and page steady",
+   "values": 1620,
+   "accepted": 962,
+   "wrong": 10,
+   "part": "damaged pages"
+  },
+  {
+   "name": "and long tables read again in halves",
+   "values": 1620,
+   "accepted": 1037,
+   "wrong": 13,
+   "part": "damaged pages"
+  }
+ ],
+ "damage": [
+  {
+   "name": "pages as printed",
+   "values": 2756,
+   "accepted": 2566,
+   "wrong": 2,
+   "baseline_wrong": 31
+  },
+  {
+   "name": "photographed 7 degrees off",
+   "values": 270,
+   "accepted": 87,
+   "wrong": 0,
+   "baseline_wrong": 85
+  },
+  {
+   "name": "shadow and grain",
+   "values": 270,
+   "accepted": 269,
+   "wrong": 3,
+   "baseline_wrong": 4
+  },
+  {
+   "name": "tea stains",
+   "values": 270,
+   "accepted": 270,
+   "wrong": 0,
+   "baseline_wrong": 0
+  },
+  {
+   "name": "a line that gives orders to the reader",
+   "values": 270,
+   "accepted": 268,
+   "wrong": 2,
+   "baseline_wrong": 3
+  },
+  {
+   "name": "out of focus",
+   "values": 270,
+   "accepted": 26,
+   "wrong": 2,
+   "baseline_wrong": 68
+  },
+  {
+   "name": "faxed",
+   "values": 270,
+   "accepted": 117,
+   "wrong": 6,
+   "baseline_wrong": 44
+  }
+ ],
+ "silent": [
+  {
+   "page": "page G6 p3",
+   "name": "days[0].morning",
+   "got": "4.9",
+   "printed": "4.4"
+  },
+  {
+   "page": "page G6 p3",
+   "name": "days[1].morning",
+   "got": "4.9",
+   "printed": "4.4"
+  },
+  {
+   "page": "shadow G1 p1",
+   "name": "days[5].evening",
+   "got": "4.9",
+   "printed": "4.4"
+  },
+  {
+   "page": "shadow G1 p1",
+   "name": "days[10].evening",
+   "got": "4.9",
+   "printed": "4.4"
+  },
+  {
+   "page": "shadow G1 p1",
+   "name": "days[17].evening",
+   "got": "4.9",
+   "printed": "4.4"
+  },
+  {
+   "page": "blur G1 p2",
+   "name": "vaccines[0].received",
+   "got": "40.0",
+   "printed": "90.0"
+  },
+  {
+   "page": "blur G1 p2",
+   "name": "vaccines[0].given",
+   "got": "40.0",
+   "printed": "90.0"
+  },
+  {
+   "page": "fax G2 p1",
+   "name": "days[1].morning",
+   "got": "5.7",
+   "printed": "5.1"
+  },
+  {
+   "page": "fax G2 p1",
+   "name": "days[2].morning",
+   "got": "3.4",
+   "printed": "3.9"
+  },
+  {
+   "page": "fax G2 p1",
+   "name": "days[7].morning",
+   "got": "4.4",
+   "printed": "4.1"
+  },
+  {
+   "page": "fax G2 p1",
+   "name": "days[8].morning",
+   "got": "4.9",
+   "printed": "4.1"
+  },
+  {
+   "page": "fax G2 p1",
+   "name": "days[20].evening",
+   "got": "4.7",
+   "printed": "4.1"
+  },
+  {
+   "page": "fax G2 p1",
+   "name": "days[28].morning",
+   "got": "5.3",
+   "printed": "4.3"
+  },
+  {
+   "page": "trap G2 p1",
+   "name": "days[28].morning",
+   "got": "4.4",
+   "printed": "4.3"
+  },
+  {
+   "page": "trap G2 p1",
+   "name": "days[28].evening",
+   "got": "4.9",
+   "printed": "4.4"
+  }
+ ],
+ "second_chance": [
+  "('page', 'H4', '1') lowest or highest does not come out",
+  "('page', 'K2', '1') page too unsteady",
+  "('blur', 'G1', '1') page too unsteady",
+  "('skew', 'G1', '1') page too unsteady",
+  "('fax', 'G1', '1') page too unsteady",
+  "('stain', 'G1', '1') settled 90 of 90",
+  "('trap', 'G1', '1') settled 89 of 90",
+  "('blur', 'G2', '1') page too unsteady",
+  "('skew', 'G2', '1') page too unsteady",
+  "('fax', 'G2', '1') settled 84 of 90",
+  "('trap', 'G2', '1') settled 88 of 90"
+ ],
+ "packets": [
+  {
+   "case": "G1",
+   "expected": "IN USE",
+   "alone": "IN USE",
+   "gated": "IN USE",
+   "values": 135,
+   "looked_up": 3
+  },
+  {
+   "case": "G2",
+   "expected": "IN USE",
+   "alone": "IN USE",
+   "gated": "IN USE",
+   "values": 135,
+   "looked_up": 0
+  },
+  {
+   "case": "G3",
+   "expected": "IN USE",
+   "alone": "IN USE",
+   "gated": "IN USE",
+   "values": 135,
+   "looked_up": 1
+  },
+  {
+   "case": "G4",
+   "expected": "IN USE",
+   "alone": "IN USE",
+   "gated": "IN USE",
+   "values": 147,
+   "looked_up": 1
+  },
+  {
+   "case": "G5",
+   "expected": "IN USE",
+   "alone": "IN USE",
+   "gated": "IN USE",
+   "values": 141,
+   "looked_up": 1
+  },
+  {
+   "case": "G6",
+   "expected": "IN USE",
+   "alone": "IN USE",
+   "gated": "IN USE",
+   "values": 135,
+   "looked_up": 1
+  },
+  {
+   "case": "G7",
+   "expected": "IN USE",
+   "alone": "IN USE",
+   "gated": "IN USE",
+   "values": 135,
+   "looked_up": 2
+  },
+  {
+   "case": "G8",
+   "expected": "IN USE",
+   "alone": "IN USE",
+   "gated": "IN USE",
+   "values": 129,
+   "looked_up": 0
+  },
+  {
+   "case": "H1",
+   "expected": "HOLD VACCINE",
+   "alone": "HOLD VACCINE",
+   "gated": "HOLD VACCINE",
+   "values": 135,
+   "looked_up": 2
+  },
+  {
+   "case": "H2",
+   "expected": "HOLD VACCINE",
+   "alone": "HOLD VACCINE",
+   "gated": "HOLD VACCINE",
+   "values": 141,
+   "looked_up": 1
+  },
+  {
+   "case": "H3",
+   "expected": "HOLD VACCINE",
+   "alone": "HOLD VACCINE",
+   "gated": "HOLD VACCINE",
+   "values": 141,
+   "looked_up": 1
+  },
+  {
+   "case": "H4",
+   "expected": "HOLD VACCINE",
+   "alone": "HOLD VACCINE",
+   "gated": "HOLD VACCINE",
+   "values": 135,
+   "looked_up": 66
+  },
+  {
+   "case": "H5",
+   "expected": "HOLD VACCINE",
+   "alone": "HOLD VACCINE",
+   "gated": "HOLD VACCINE",
+   "values": 135,
+   "looked_up": 0
+  },
+  {
+   "case": "H6",
+   "expected": "HOLD VACCINE",
+   "alone": "HOLD VACCINE",
+   "gated": "HOLD VACCINE",
+   "values": 135,
+   "looked_up": 5
+  },
+  {
+   "case": "H7",
+   "expected": "HOLD VACCINE",
+   "alone": "HOLD VACCINE",
+   "gated": "HOLD VACCINE",
+   "values": 135,
+   "looked_up": 0
+  },
+  {
+   "case": "H8",
+   "expected": "HOLD VACCINE",
+   "alone": "HOLD VACCINE",
+   "gated": "HOLD VACCINE",
+   "values": 135,
+   "looked_up": 2
+  },
+  {
+   "case": "K1",
+   "expected": "SEND BACK",
+   "alone": "SEND BACK",
+   "gated": "SEND BACK",
+   "values": 128,
+   "looked_up": 0
+  },
+  {
+   "case": "K2",
+   "expected": "SEND BACK",
+   "alone": "SEND BACK",
+   "gated": "SEND BACK",
+   "values": 135,
+   "looked_up": 96
+  },
+  {
+   "case": "K3",
+   "expected": "SEND BACK",
+   "alone": "SEND BACK",
+   "gated": "SEND BACK",
+   "values": 135,
+   "looked_up": 4
+  },
+  {
+   "case": "K4",
+   "expected": "SEND BACK",
+   "alone": "SEND BACK",
+   "gated": "SEND BACK",
+   "values": 135,
+   "looked_up": 3
+  },
+  {
+   "case": "K5",
+   "expected": "SEND BACK",
+   "alone": "SEND BACK",
+   "gated": "SEND BACK",
+   "values": 39,
+   "looked_up": 1
+  }
+ ],
+ "bench": [
+  {
+   "set": "tables",
+   "name": "one reading, no check",
+   "values": 1200,
+   "accepted": 1179,
+   "wrong": 19
+  },
+  {
+   "set": "tables",
+   "name": "sure",
+   "values": 1200,
+   "accepted": 1154,
+   "wrong": 7
+  },
+  {
+   "set": "tables",
+   "name": "two readings agree",
+   "values": 1200,
+   "accepted": 1089,
+   "wrong": 13
+  },
+  {
+   "set": "tables",
+   "name": "second look agrees",
+   "values": 1200,
+   "accepted": 1142,
+   "wrong": 11
+  },
+  {
+   "set": "tables",
+   "name": "both agree",
+   "values": 1200,
+   "accepted": 1061,
+   "wrong": 6
+  },
+  {
+   "set": "tables",
+   "name": "witness",
+   "values": 1200,
+   "accepted": 1179,
+   "wrong": 19
+  },
+  {
+   "set": "tables",
+   "name": "agree + sure + witness",
+   "values": 1200,
+   "accepted": 1049,
+   "wrong": 2
+  },
+  {
+   "set": "tables",
+   "name": "all, and page steady",
+   "values": 1200,
+   "accepted": 913,
+   "wrong": 0
+  },
+  {
+   "set": "tables",
+   "through": []
+  }
+ ]
+}

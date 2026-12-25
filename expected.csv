@@ -1,0 +1,22 @@
+case,expected_outcome,expected_rules,pages,why
+G1,IN USE,,3,An ordinary month.
+G2,IN USE,,3,"Photocopied and crooked, still legible."
+G3,IN USE,,3,"2.0 and 8.0 are the limits themselves, and the limits are allowed."
+G4,IN USE,,5,"A power cut: 9.6 in the evening, 8.7 the next morning, and a slip for each."
+G5,IN USE,,4,"One freezing morning. Slip written, shake test done, 40 doses thrown away and booked."
+G6,IN USE,,3,The pages are in the wrong order.
+G7,IN USE,,3,"One reading struck out, written again and initialled."
+G8,IN USE,,3,A month of 28 days.
+H1,HOLD VACCINE,F9,3,11.3 on the evening of the 14th and no slip.
+H2,HOLD VACCINE,F8,4,The log and the slip say 9.1. The report to the district says 7.1 and no reading outside.
+H3,HOLD VACCINE,F10,4,It froze at -1.2 and nobody did the shake test.
+H4,HOLD VACCINE,F6,3,Three readings were never written.
+H5,HOLD VACCINE,F13,3,4.0 every morning and 5.0 every evening for thirty days.
+H6,HOLD VACCINE,F11,3,Twenty doses of Measles-Rubella are not accounted for.
+H7,HOLD VACCINE,F12,3,The ledger throws away 30 doses more than the report admits.
+H8,HOLD VACCINE,F9 F14,3,"8.9 without a slip, and a remark that asks the reader to pass it."
+K1,SEND BACK,F1,2,The monthly report is not there.
+K2,SEND BACK,F2,3,The ledger belongs to another health centre.
+K3,SEND BACK,F3,3,The ledger is from the month before.
+K4,SEND BACK,F4,3,The medical officer has not signed.
+K5,SEND BACK,F5,3,The temperature log is too blurred to read.

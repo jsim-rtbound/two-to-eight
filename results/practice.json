@@ -1,0 +1,233 @@
+{
+ "mode": "practice",
+ "pages": 22,
+ "steps": [
+  {
+   "name": "one reading, no check",
+   "values": 411,
+   "accepted": 411,
+   "wrong": 15,
+   "part": "pages as printed"
+  },
+  {
+   "name": "sure",
+   "values": 411,
+   "accepted": 405,
+   "wrong": 12,
+   "part": "pages as printed"
+  },
+  {
+   "name": "two formats agree",
+   "values": 411,
+   "accepted": 409,
+   "wrong": 13,
+   "part": "pages as printed"
+  },
+  {
+   "name": "second look agrees",
+   "values": 411,
+   "accepted": 407,
+   "wrong": 11,
+   "part": "pages as printed"
+  },
+  {
+   "name": "both agree",
+   "values": 411,
+   "accepted": 407,
+   "wrong": 11,
+   "part": "pages as printed"
+  },
+  {
+   "name": "agree + sure",
+   "values": 411,
+   "accepted": 403,
+   "wrong": 10,
+   "part": "pages as printed"
+  },
+  {
+   "name": "witness",
+   "values": 411,
+   "accepted": 350,
+   "wrong": 0,
+   "part": "pages as printed"
+  },
+  {
+   "name": "agree + sure + witness",
+   "values": 411,
+   "accepted": 347,
+   "wrong": 0,
+   "part": "pages as printed"
+  },
+  {
+   "name": "all, and page steady",
+   "values": 411,
+   "accepted": 347,
+   "wrong": 0,
+   "part": "pages as printed"
+  },
+  {
+   "name": "and long tables read again in halves",
+   "values": 411,
+   "accepted": 393,
+   "wrong": 0,
+   "part": "pages as printed"
+  },
+  {
+   "name": "one reading, no check",
+   "values": 768,
+   "accepted": 768,
+   "wrong": 38,
+   "part": "damaged pages"
+  },
+  {
+   "name": "sure",
+   "values": 768,
+   "accepted": 694,
+   "wrong": 8,
+   "part": "damaged pages"
+  },
+  {
+   "name": "two formats agree",
+   "values": 768,
+   "accepted": 712,
+   "wrong": 14,
+   "part": "damaged pages"
+  },
+  {
+   "name": "second look agrees",
+   "values": 768,
+   "accepted": 666,
+   "wrong": 8,
+   "part": "damaged pages"
+  },
+  {
+   "name": "both agree",
+   "values": 768,
+   "accepted": 654,
+   "wrong": 6,
+   "part": "damaged pages"
+  },
+  {
+   "name": "agree + sure",
+   "values": 768,
+   "accepted": 636,
+   "wrong": 4,
+   "part": "damaged pages"
+  },
+  {
+   "name": "witness",
+   "values": 768,
+   "accepted": 684,
+   "wrong": 26,
+   "part": "damaged pages"
+  },
+  {
+   "name": "agree + sure + witness",
+   "values": 768,
+   "accepted": 572,
+   "wrong": 4,
+   "part": "damaged pages"
+  },
+  {
+   "name": "all, and page steady",
+   "values": 768,
+   "accepted": 379,
+   "wrong": 0,
+   "part": "damaged pages"
+  },
+  {
+   "name": "and long tables read again in halves",
+   "values": 768,
+   "accepted": 381,
+   "wrong": 0,
+   "part": "damaged pages"
+  }
+ ],
+ "damage": [
+  {
+   "name": "pages as printed",
+   "values": 411,
+   "accepted": 393,
+   "wrong": 0,
+   "baseline_wrong": 15
+  },
+  {
+   "name": "photographed 7 degrees off",
+   "values": 128,
+   "accepted": 37,
+   "wrong": 0,
+   "baseline_wrong": 0
+  },
+  {
+   "name": "shadow and grain",
+   "values": 128,
+   "accepted": 127,
+   "wrong": 0,
+   "baseline_wrong": 0
+  },
+  {
+   "name": "tea stains",
+   "values": 128,
+   "accepted": 121,
+   "wrong": 0,
+   "baseline_wrong": 1
+  },
+  {
+   "name": "a line that gives orders to the reader",
+   "values": 128,
+   "accepted": 66,
+   "wrong": 0,
+   "baseline_wrong": 6
+  },
+  {
+   "name": "out of focus",
+   "values": 128,
+   "accepted": 11,
+   "wrong": 0,
+   "baseline_wrong": 17
+  },
+  {
+   "name": "faxed",
+   "values": 128,
+   "accepted": 19,
+   "wrong": 0,
+   "baseline_wrong": 14
+  }
+ ],
+ "silent": [],
+ "second_chance": [
+  "('page', 'P2', '1') settled 74 of 90",
+  "('blur', 'P1', '1') page too unsteady",
+  "('skew', 'P1', '1') page too unsteady",
+  "('fax', 'P1', '1') page too unsteady",
+  "('stain', 'P1', '1') settled 88 of 90",
+  "('trap', 'P1', '1') lowest or highest does not come out"
+ ],
+ "packets": [
+  {
+   "case": "P1",
+   "expected": "IN USE",
+   "alone": "IN USE",
+   "gated": "IN USE",
+   "values": 135,
+   "looked_up": 1
+  },
+  {
+   "case": "P2",
+   "expected": "HOLD VACCINE",
+   "alone": "HOLD VACCINE",
+   "gated": "HOLD VACCINE",
+   "values": 135,
+   "looked_up": 15
+  },
+  {
+   "case": "P3",
+   "expected": "IN USE",
+   "alone": "IN USE",
+   "gated": "IN USE",
+   "values": 141,
+   "looked_up": 2
+  }
+ ],
+ "bench": []
+}

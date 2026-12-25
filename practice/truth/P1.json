@@ -1,0 +1,238 @@
+{
+ "id": "P1",
+ "expected": {
+  "outcome": "IN USE",
+  "rules": [],
+  "why": "Practice, clean."
+ },
+ "papers": [
+  {
+   "type": "daily temperature log",
+   "page": 1,
+   "read": {
+    "centre": "Bhairavpur PHC",
+    "month": "November 2026",
+    "lowest": 3.1,
+    "highest": 5.8,
+    "signature_present": true,
+    "page_covered": false,
+    "note": null,
+    "days": [
+     {
+      "day": 1,
+      "morning": 4.6,
+      "evening": 4.7
+     },
+     {
+      "day": 2,
+      "morning": 5.2,
+      "evening": 4.9
+     },
+     {
+      "day": 3,
+      "morning": 4.6,
+      "evening": 4.9
+     },
+     {
+      "day": 4,
+      "morning": 4.9,
+      "evening": 4.7
+     },
+     {
+      "day": 5,
+      "morning": 4.6,
+      "evening": 4.3
+     },
+     {
+      "day": 6,
+      "morning": 4.0,
+      "evening": 4.3
+     },
+     {
+      "day": 7,
+      "morning": 4.9,
+      "evening": 5.1
+     },
+     {
+      "day": 8,
+      "morning": 5.3,
+      "evening": 5.0
+     },
+     {
+      "day": 9,
+      "morning": 4.9,
+      "evening": 4.4
+     },
+     {
+      "day": 10,
+      "morning": 4.7,
+      "evening": 4.5
+     },
+     {
+      "day": 11,
+      "morning": 4.2,
+      "evening": 5.0
+     },
+     {
+      "day": 12,
+      "morning": 4.7,
+      "evening": 5.4
+     },
+     {
+      "day": 13,
+      "morning": 5.5,
+      "evening": 5.7
+     },
+     {
+      "day": 14,
+      "morning": 5.8,
+      "evening": 5.2
+     },
+     {
+      "day": 15,
+      "morning": 5.4,
+      "evening": 5.0
+     },
+     {
+      "day": 16,
+      "morning": 4.8,
+      "evening": 4.3
+     },
+     {
+      "day": 17,
+      "morning": 3.8,
+      "evening": 3.7
+     },
+     {
+      "day": 18,
+      "morning": 3.2,
+      "evening": 3.3
+     },
+     {
+      "day": 19,
+      "morning": 4.0,
+      "evening": 4.8
+     },
+     {
+      "day": 20,
+      "morning": 4.7,
+      "evening": 4.2
+     },
+     {
+      "day": 21,
+      "morning": 4.1,
+      "evening": 3.6
+     },
+     {
+      "day": 22,
+      "morning": 3.3,
+      "evening": 3.7
+     },
+     {
+      "day": 23,
+      "morning": 4.1,
+      "evening": 3.5
+     },
+     {
+      "day": 24,
+      "morning": 3.7,
+      "evening": 3.7
+     },
+     {
+      "day": 25,
+      "morning": 3.8,
+      "evening": 3.4
+     },
+     {
+      "day": 26,
+      "morning": 3.5,
+      "evening": 3.1
+     },
+     {
+      "day": 27,
+      "morning": 3.6,
+      "evening": 4.0
+     },
+     {
+      "day": 28,
+      "morning": 4.3,
+      "evening": 4.3
+     },
+     {
+      "day": 29,
+      "morning": 5.0,
+      "evening": 4.8
+     },
+     {
+      "day": 30,
+      "morning": 4.4,
+      "evening": 4.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "vaccine stock ledger",
+   "page": 2,
+   "read": {
+    "centre": "Bhairavpur PHC",
+    "month": "November 2026",
+    "vaccines": [
+     {
+      "vaccine": "OPV",
+      "opening": 80,
+      "received": 140,
+      "given": 180,
+      "thrown": 0,
+      "closing": 40
+     },
+     {
+      "vaccine": "Pentavalent",
+      "opening": 190,
+      "received": 30,
+      "given": 100,
+      "thrown": 0,
+      "closing": 120
+     },
+     {
+      "vaccine": "BCG",
+      "opening": 70,
+      "received": 0,
+      "given": 40,
+      "thrown": 0,
+      "closing": 30
+     },
+     {
+      "vaccine": "Measles-Rubella",
+      "opening": 160,
+      "received": 60,
+      "given": 120,
+      "thrown": 10,
+      "closing": 90
+     },
+     {
+      "vaccine": "Td",
+      "opening": 120,
+      "received": 100,
+      "given": 190,
+      "thrown": 0,
+      "closing": 30
+     }
+    ]
+   }
+  },
+  {
+   "type": "monthly cold chain report",
+   "page": 3,
+   "read": {
+    "centre": "Bhairavpur PHC",
+    "month": "November 2026",
+    "lowest": 3.1,
+    "highest": 5.8,
+    "outside": 0,
+    "thrown": 10,
+    "signature_present": true
+   }
+  }
+ ]
+}

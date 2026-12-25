@@ -1,0 +1,7 @@
+torch
+transformers==4.57.6
+accelerate
+einops
+pillow
+numpy
+pymupdf

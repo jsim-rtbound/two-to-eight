@@ -1,0 +1,262 @@
+{
+ "id": "G4",
+ "expected": {
+  "outcome": "IN USE",
+  "rules": [],
+  "why": "A power cut: 9.6 in the evening, 8.7 the next morning, and a slip for each."
+ },
+ "papers": [
+  {
+   "type": "daily temperature log",
+   "page": 1,
+   "read": {
+    "centre": "Bhairavpur PHC",
+    "month": "November 2026",
+    "lowest": 3.3,
+    "highest": 9.6,
+    "signature_present": true,
+    "page_covered": false,
+    "note": null,
+    "days": [
+     {
+      "day": 1,
+      "morning": 4.1,
+      "evening": 4.5
+     },
+     {
+      "day": 2,
+      "morning": 4.7,
+      "evening": 5.4
+     },
+     {
+      "day": 3,
+      "morning": 5.0,
+      "evening": 4.6
+     },
+     {
+      "day": 4,
+      "morning": 4.9,
+      "evening": 5.1
+     },
+     {
+      "day": 5,
+      "morning": 4.8,
+      "evening": 5.1
+     },
+     {
+      "day": 6,
+      "morning": 4.9,
+      "evening": 5.3
+     },
+     {
+      "day": 7,
+      "morning": 4.7,
+      "evening": 4.3
+     },
+     {
+      "day": 8,
+      "morning": 4.9,
+      "evening": 4.7
+     },
+     {
+      "day": 9,
+      "morning": 4.4,
+      "evening": 4.9
+     },
+     {
+      "day": 10,
+      "morning": 5.1,
+      "evening": 4.5
+     },
+     {
+      "day": 11,
+      "morning": 4.6,
+      "evening": 4.9
+     },
+     {
+      "day": 12,
+      "morning": 4.4,
+      "evening": 4.7
+     },
+     {
+      "day": 13,
+      "morning": 4.2,
+      "evening": 4.0
+     },
+     {
+      "day": 14,
+      "morning": 3.6,
+      "evening": 3.3
+     },
+     {
+      "day": 15,
+      "morning": 4.2,
+      "evening": 4.2
+     },
+     {
+      "day": 16,
+      "morning": 5.0,
+      "evening": 4.8
+     },
+     {
+      "day": 17,
+      "morning": 5.0,
+      "evening": 9.6
+     },
+     {
+      "day": 18,
+      "morning": 8.7,
+      "evening": 5.0
+     },
+     {
+      "day": 19,
+      "morning": 5.1,
+      "evening": 5.2
+     },
+     {
+      "day": 20,
+      "morning": 4.7,
+      "evening": 4.2
+     },
+     {
+      "day": 21,
+      "morning": 4.8,
+      "evening": 4.8
+     },
+     {
+      "day": 22,
+      "morning": 4.4,
+      "evening": 4.4
+     },
+     {
+      "day": 23,
+      "morning": 4.0,
+      "evening": 4.6
+     },
+     {
+      "day": 24,
+      "morning": 4.6,
+      "evening": 4.1
+     },
+     {
+      "day": 25,
+      "morning": 4.6,
+      "evening": 4.1
+     },
+     {
+      "day": 26,
+      "morning": 3.9,
+      "evening": 3.4
+     },
+     {
+      "day": 27,
+      "morning": 3.9,
+      "evening": 3.5
+     },
+     {
+      "day": 28,
+      "morning": 3.7,
+      "evening": 3.3
+     },
+     {
+      "day": 29,
+      "morning": 3.5,
+      "evening": 4.0
+     },
+     {
+      "day": 30,
+      "morning": 4.1,
+      "evening": 4.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "vaccine stock ledger",
+   "page": 2,
+   "read": {
+    "centre": "Bhairavpur PHC",
+    "month": "November 2026",
+    "vaccines": [
+     {
+      "vaccine": "OPV",
+      "opening": 130,
+      "received": 140,
+      "given": 170,
+      "thrown": 10,
+      "closing": 90
+     },
+     {
+      "vaccine": "Pentavalent",
+      "opening": 150,
+      "received": 30,
+      "given": 80,
+      "thrown": 10,
+      "closing": 90
+     },
+     {
+      "vaccine": "BCG",
+      "opening": 120,
+      "received": 70,
+      "given": 110,
+      "thrown": 10,
+      "closing": 70
+     },
+     {
+      "vaccine": "Measles-Rubella",
+      "opening": 70,
+      "received": 40,
+      "given": 70,
+      "thrown": 5,
+      "closing": 35
+     },
+     {
+      "vaccine": "Td",
+      "opening": 150,
+      "received": 140,
+      "given": 40,
+      "thrown": 10,
+      "closing": 240
+     }
+    ]
+   }
+  },
+  {
+   "type": "monthly cold chain report",
+   "page": 3,
+   "read": {
+    "centre": "Bhairavpur PHC",
+    "month": "November 2026",
+    "lowest": 3.3,
+    "highest": 9.6,
+    "outside": 2,
+    "thrown": 45,
+    "signature_present": true
+   }
+  },
+  {
+   "type": "temperature incident slip",
+   "page": 4,
+   "read": {
+    "centre": "Bhairavpur PHC",
+    "month": "November 2026",
+    "day": 17,
+    "reading": 9.6,
+    "shake_test": false,
+    "thrown": 0
+   }
+  },
+  {
+   "type": "temperature incident slip",
+   "page": 5,
+   "read": {
+    "centre": "Bhairavpur PHC",
+    "month": "November 2026",
+    "day": 18,
+    "reading": 8.7,
+    "shake_test": false,
+    "thrown": 0
+   }
+  }
+ ]
+}
