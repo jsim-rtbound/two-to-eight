@@ -2,7 +2,7 @@
 
 **A copy of a vaccine refrigerator log is only useful if one knows which numbers in it can be believed. This repository gives each number read by Patram 1.5 a state: accept, review or abstain.**
 
-Entry for the Patram Innovision Hackathon, Track 3, Zero silent errors. Demo: <https://jsim-rtbound.github.io/two-to-eight/>
+Entry for the Patram Innovision Hackathon, Track 3, Zero silent errors. Demo: <https://jsim-rtbound.github.io/two-to-eight/>. Film, two and a half minutes: <https://youtu.be/kt2mieKUWaA>
 
 ## Result
 
